@@ -1,7 +1,7 @@
 # Xal's Keep
 
 One window for Xal's collection addons - Reins, Warchest, Emporium and
-Armoire - each in its own tab.
+Armoire - each in its own tab. Runs on Retail and WoW: Forever.
 
 Mounts, weapons, decor, appearances - collect more than one and you end up
 with a window for each. Xal's Keep gives them one home: each addon gets a spot
@@ -21,6 +21,8 @@ the Keep just pulls them under one roof.
 - The sidebar only shows the addons you actually have installed.
 - Reopens on the last tab you had open, wherever you last dragged it.
 - Minimap button - left-click opens the Keep, right-click opens settings.
+- Runs on WoW: Forever too, with Reins, Warchest and Armoire (Emporium is
+  Retail only).
 
 ## Commands
 
@@ -36,8 +38,8 @@ the Keep just pulls them under one roof.
 ## Installing
 
 Install from CurseForge, or drop the `XalsKeep` folder into
-`World of Warcraft\_retail_\Interface\AddOns\` alongside any of Xal's Reins,
-Warchest, Emporium or Armoire.
+`World of Warcraft\_retail_\Interface\AddOns\` (or `_forever_` for WoW:
+Forever) alongside any of Xal's Reins, Warchest, Emporium or Armoire.
 
 ## License
 
