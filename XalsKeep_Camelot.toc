@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: Xal's Keep
+## Version: @project-version@
+## Notes: One window for Xal's collection addons - Reins, Warchest and Armoire - each in its own tab.
+## Author: XalaMental
+## X-License: All Rights Reserved
+## X-Curse-Project-ID: 1732983
+## SavedVariables: XalsKeepDB
+## IconTexture: Interface\AddOns\XalsKeep\Icon.png
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler\CallbackHandler-1.0.lua
+libs\LibDataBroker\LibDataBroker-1.1.lua
+libs\LibDBIcon\LibDBIcon-1.0.lua
+
+Bootstrap.lua
+BrandStyle.lua
+WhatsNew.lua
+ZoneAlert.lua
+Hub.lua
+Engine.lua
+SettingsPanel.lua
+MinimapButton.lua
+ChatCommands.lua
