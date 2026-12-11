@@ -27,15 +27,14 @@ local Brand = addonTable.BrandStyle
 -- ── Update this block every release to match CHANGELOG.md ──────
 -- (no "version" field here on purpose - see note above)
 W.WHATS_NEW = {
-    date = "October 29, 2026",
-    intro = "Welcome to the Keep - one window for your whole collection.",
+    date = "December 10, 2026",
+    intro = "The Keep is on WoW: Forever now too.",
     sections = {
         { heading = "New", items = {
-            "Reins, Warchest, Emporium and Armoire all open in one window, each with its own spot in the sidebar.",
-            "One icon instead of eight - the four addons' minimap buttons and zone alerts step aside for the Keep's rook.",
-            "One zone alert for all four - the rook shows up whenever the zone you're in has something to collect, with the total on its badge.",
-            "Every addon's settings in the Keep's options, alongside its own.",
-            "Its own minimap button and /xk or /keep commands.",
+            "Runs on WoW: Forever, holding Reins, Warchest and Armoire in one window, same as on Retail.",
+        } },
+        { heading = "Fixed", items = {
+            "The rook zone alert's glow no longer draws a dark square behind it.",
         } },
     },
 }
