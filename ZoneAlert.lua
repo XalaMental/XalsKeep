@@ -78,10 +78,12 @@ local function BuildIcon()
     -- adds almost nothing to a bright background (it was invisible over
     -- Silvermoon's pale stone), so a normal-blended copy sits under it to
     -- tint bright backgrounds, while the ADD copy carries it on dark ones.
-    -- 2.4x the icon, same as Armoire's and Warchest's glow.
+    -- The normal-blended layer has to be our own ZoneGlow.png: star4 has no
+    -- transparency, only black, which ADD ignores but BLEND draws as a dark
+    -- square. 2.4x the icon, same as Armoire's and Warchest's glow.
     local GLOW_SIZE = ICON_SIZE * 2.4
     local glowBase = f:CreateTexture(nil, "BACKGROUND", nil, 0)
-    glowBase:SetTexture("Interface\\Cooldown\\star4")
+    glowBase:SetTexture("Interface\\AddOns\\XalsKeep\\Textures\\ZoneGlow.png")
     glowBase:SetBlendMode("BLEND")
     glowBase:SetSize(GLOW_SIZE, GLOW_SIZE)
     glowBase:SetPoint("CENTER")
