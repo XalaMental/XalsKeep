@@ -1,4 +1,4 @@
-## Interface: 120100, 120105, 120107, 120007
+## Interface: 120100, 120105, 120107, 120200, 120007
 ## Title: Xal's Keep
 ## Version: @project-version@
 ## Notes: One window for Xal's collection addons - Reins, Warchest, Emporium and Armoire - each in its own tab.
